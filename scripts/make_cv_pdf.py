@@ -99,10 +99,10 @@ VARIANTES = {
                 # Copie sur le bureau, a cote du CV de candidature. Le nom
                 # dit lequel des deux c'est : deux fichiers nommes presque
                 # pareil au moment d'en joindre un, c'est l'erreur assuree.
-                BUREAU / "CV-Moussa-Zedira-Alternance-TSSR.pdf"],
+                BUREAU / "CV-Moussa-Zedira-Alternance-BTS-SIO.pdf"],
         "docx": [RACINE / "cv" / "CV-Moussa-Zedira.docx",
                  RACINE / "public" / "CV.MoussaZedira.docx"],
-        "mots_cles": ["alternance", "TSSR", "SIEM"],
+        "mots_cles": ["alternance", "BTS SIO", "SISR", "SIEM"],
         "interdits": [],
     },
     # La variante a deposer sur les jobboards. Le nom de fichier est explicite :
